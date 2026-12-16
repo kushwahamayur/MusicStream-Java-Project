@@ -1,0 +1,8 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>MusicStream</title><link rel="stylesheet" href="/style.css"></head>
+<body><header><h1>♫ MusicStream</h1><input id="search" placeholder="Search songs or artists"><button onclick="loadSongs()">Search</button></header>
+<main><section><h2>Your music library</h2><p id="message">Upload audio you own or are licensed to stream.</p><div id="songs" class="songs"></div></section>
+<aside><h2>Upload a song</h2><form id="uploadForm"><input name="title" placeholder="Song title" required><input name="artist" placeholder="Artist"><input name="genre" placeholder="Genre"><input name="album" placeholder="Album"><input name="audio" type="file" accept="audio/*" required><button>Upload song</button></form>
+<h2>Create playlist</h2><form id="playlistForm"><input name="name" placeholder="Playlist name" required><input name="ownerEmail" type="email" placeholder="Your email"><button>Create playlist</button></form><div id="playlists"></div></aside></main>
+<footer><div id="nowPlaying">Select a song to play</div><audio id="player" controls></audio></footer><script src="/app.js"></script></body></html>

@@ -1,0 +1,10 @@
+com\musicstream\service\SongService.class
+com\musicstream\MusicStreamApplication.class
+com\musicstream\repository\SongRepository.class
+com\musicstream\controller\SongController.class
+com\musicstream\entity\Playlist.class
+com\musicstream\entity\Song.class
+com\musicstream\controller\PlaylistController$CreatePlaylist.class
+com\musicstream\repository\PlaylistRepository.class
+com\musicstream\controller\ApiExceptionHandler.class
+com\musicstream\controller\PlaylistController.class
